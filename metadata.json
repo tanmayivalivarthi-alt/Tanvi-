@@ -1,0 +1,10 @@
+{
+  "name": "Bharat FoodSafe — AI-Powered Food Safety, Compliance and Digital Trust Platform",
+  "description": "Bharat FoodSafe is a digital platform designed to strengthen food safety, regulatory compliance and transparency across the food ecosystem. It combines AI-assisted compliance tools, verifiable digital credentials, secure identity infrastructure and traceability capabilities to help food businesses manage compliance evidence and enable consumers to access trustworthy information.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
